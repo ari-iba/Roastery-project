@@ -1,0 +1,32 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Jun 13 2026 22:51:37 GMT+0200 (Central European Summer Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://m02p.ucc.cloud/sap/opu/odata/sap/ZSD_006_EXAM_MGR_BATCH_SRV",
+    "appName": "batchmanager",
+    "appTitle": "Batch Manger",
+    "appDescription": "Application for batch manager",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.23",
+    "enableEslint": false,
+    "enableTypeScript": true,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.4",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZSD_006_C_BATCH_LNE_LOT"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "to_Lines"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
